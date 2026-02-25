@@ -1,3 +1,4 @@
+window.BIBLE_CONTENT = {
 genesis: {
  1: `
 <h1>A Criação dos Céus e a Terra</h1>
@@ -1864,5 +1865,6 @@ genesis: {
 <p><b class="verse-num">25</b> - E José fez jurar os filhos de Israel, dizendo: Certamente Deus vos visitará, e fareis transportar os meus ossos daqui.</p>
 <p><b class="verse-num">26</b> - E morreu José da idade de cento e dez anos; e embalsamaram-no, e o puseram num caixão no Egito.</p>
 <h3>Gênesis 50:1-26</h3>
-`,
+`
 }
+};
